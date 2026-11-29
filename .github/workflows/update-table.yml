@@ -1,9 +1,9 @@
-name: Update Repo Release Table
+name: Update App & Repo Release Table
 
 on:
   schedule:
     - cron: '0 0 * * *' # Runs daily at midnight UTC
-  workflow_dispatch:      # Allows manual runs from the Actions tab
+  workflow_dispatch:      # Allows manual trigger from the Actions tab
 
 permissions:
   contents: write
@@ -15,31 +15,78 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Set up Python and dependencies
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install scraping libraries
+        run: pip install google-play-scraper requests beautifulsoup4
+
       - name: Generate Markdown Table
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 - << 'EOF'
-          import subprocess, json, re
+          import subprocess, json, re, datetime
+          import requests
+          from bs4 import BeautifulSoup
+          from google_play_scraper import app as gp_app
 
-          with open("repos.txt", "r") as f:
-              repos = [line.strip() for line in f if line.strip() and not line.startswith("#")]
+          with open("sources.json", "r") as f:
+              sources = json.load(f)
 
           rows = [
-              "| Repository | Latest Version | Release Date |",
+              "| App / Repository | Latest Version | Release Date |",
               "| :--- | :--- | :--- |"
           ]
 
-          for repo in repos:
-              cmd = ["gh", "api", f"repos/{repo}/releases/latest"]
-              res = subprocess.run(cmd, capture_output=True, text=True)
-              if res.returncode == 0:
-                  data = json.loads(res.stdout)
-                  tag = data.get("tag_name", "N/A")
-                  date = data.get("published_at", "")[:10] or "N/A"
-              else:
-                  tag, date = "No releases", "N/A"
-              rows.append(f"| [{repo}](https://github.com/{repo}) | `{tag}` | {date} |")
+          for item in sources:
+              name = item["name"]
+              url = item["url"]
+              src_type = item["type"]
+              version, date = "N/A", "N/A"
+
+              try:
+                  if src_type == "github":
+                      cmd = ["gh", "api", f"repos/{item['repo']}/releases/latest"]
+                      res = subprocess.run(cmd, capture_output=True, text=True)
+                      if res.returncode == 0:
+                          data = json.loads(res.stdout)
+                          version = data.get("tag_name", "N/A")
+                          date = data.get("published_at", "")[:10] or "N/A"
+                      else:
+                          version = "No releases"
+
+                  elif src_type == "google_play":
+                      result = gp_app(item["package_id"], lang="en", country="us")
+                      raw_ver = result.get("version")
+                      version = raw_ver if raw_ver and raw_ver != "Varies with device" else "Play Store"
+                      updated_ts = result.get("updated")
+                      if updated_ts:
+                          date = datetime.datetime.fromtimestamp(updated_ts, tz=datetime.timezone.utc).strftime("%Y-%m-%d")
+
+                  elif src_type == "web_regex":
+                      resp = requests.get(url, timeout=15)
+                      resp.raise_for_status()
+                      text = BeautifulSoup(resp.text, "html.parser").get_text("\n")
+
+                      v_match = re.search(item[version_regex], text)
+                      if v_match
+                          version = f"v{v_match.group(1)}"
+
+                      d_match = re.search(item["date_regex"], text)
+                      if d_match:
+                        parsed_date = datetime.datetime.strptime(d_match.group(1), item["date_format"])
+                        date = parsed_date.strftime("%Y-%m-%d")
+                      
+
+              except Exception as e:
+                  print(f"Error fetching {name}: {e}")
+                  version, date = "Check link", "N/A"
+
+              ver_display = f"`{version}`" if version not in ["Play Store", "Check link", "No releases"] else version
+              rows.append(f"| [{name}]({url}) | {ver_display} | {date} |")
 
           table_md = "\n".join(rows)
 
@@ -60,6 +107,6 @@ jobs:
       - name: Commit and push changes
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.email "41898282+github-actions[bot]@://github.com"
           git add README.md
           git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update release table" && git push)

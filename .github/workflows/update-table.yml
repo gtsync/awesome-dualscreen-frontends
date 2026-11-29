@@ -72,7 +72,7 @@ jobs:
                       text = BeautifulSoup(resp.text, "html.parser").get_text("\n")
 
                       v_match = re.search(item[version_regex], text)
-                      if v_match
+                      if v_match:
                           version = f"v{v_match.group(1)}"
 
                       d_match = re.search(item["date_regex"], text)

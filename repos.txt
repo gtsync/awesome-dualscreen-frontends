@@ -1,0 +1,11 @@
+inssekt/CocoonFE
+iisu-network/iiSU
+TapiocaFox/Daijishou
+retrohrai/Releases
+likeich/console-launcher
+misobadev/neostation-frontend
+zneko-org/zneko-launcher
+rommapp/argosy-launcher
+CannoliHQ/cannoli
+WaveLauncher/WaveLauncher
+FabianZettl/konsoru-launcher-releases

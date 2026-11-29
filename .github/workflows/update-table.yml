@@ -62,7 +62,7 @@ jobs:
                   
                   elif src_type == "google_play":
                       pkg = item["package_id"]
-                      url = url or f"https://google.com{pkg}"
+                      url = url or f"https://google.com{pkg}/"
                       result = gp_app(pkg, lang="en", country="us")
                       raw_ver = result.get("version")
                       version = raw_ver if raw_ver and raw_ver != "Varies with device" else "Play Store"

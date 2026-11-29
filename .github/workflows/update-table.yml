@@ -1,0 +1,65 @@
+name: Update Repo Release Table
+
+on:
+  schedule:
+    - cron: '0 0 * * *' # Runs daily at midnight UTC
+  workflow_dispatch:      # Allows manual runs from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate Markdown Table
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - << 'EOF'
+          import subprocess, json, re
+
+          with open("repos.txt", "r") as f:
+              repos = [line.strip() for line in f if line.strip() and not line.startswith("#")]
+
+          rows = [
+              "| Repository | Latest Version | Release Date |",
+              "| :--- | :--- | :--- |"
+          ]
+
+          for repo in repos:
+              cmd = ["gh", "api", f"repos/{repo}/releases/latest"]
+              res = subprocess.run(cmd, capture_output=True, text=True)
+              if res.returncode == 0:
+                  data = json.loads(res.stdout)
+                  tag = data.get("tag_name", "N/A")
+                  date = data.get("published_at", "")[:10] or "N/A"
+              else:
+                  tag, date = "No releases", "N/A"
+              rows.append(f"| [{repo}](https://github.com/{repo}) | `{tag}` | {date} |")
+
+          table_md = "\n".join(rows)
+
+          with open("README.md", "r") as f:
+              readme = f.read()
+
+          updated = re.sub(
+              r"<!-- REPO_TABLE_START -->.*?<!-- REPO_TABLE_END -->",
+              f"<!-- REPO_TABLE_START -->\n{table_md}\n<!-- REPO_TABLE_END -->",
+              readme,
+              flags=re.DOTALL
+          )
+
+          with open("README.md", "w") as f:
+              f.write(updated)
+          EOF
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update release table" && git push)

@@ -1,0 +1,116 @@
+# Editorial data is maintained here. The updater only enriches it with public metadata.
+# Keep dual_screen_support and categories manually curated.
+applications:
+  - name: ES-DE Android
+    category: Frontends
+    dual_screen_support: "Yes*"
+    website: https://es-de.org
+  - name: Cocoon
+    category: Frontends
+    dual_screen_support: "Yes"
+    website: https://github.com/inssekt/CocoonFE
+    github: inssekt/CocoonFE
+  - name: iiSU
+    category: Frontends
+    dual_screen_support: "Yes"
+    website: https://github.com/iisu-network/iiSU
+    github: iisu-network/iiSU
+  - name: Beacon
+    category: Frontends
+    dual_screen_support: "No"
+    website: https://play.google.com/store/apps/details?id=com.radikal.gamelauncher&hl=en_US
+    play_store: com.radikal.gamelauncher
+  - name: Daijishō
+    category: Frontends
+    dual_screen_support: "No"
+    website: https://github.com/TapiocaFox/Daijishou
+    github: TapiocaFox/Daijishou
+  - name: RetroHrai!
+    category: Frontends
+    dual_screen_support: "Yes"
+    website: https://github.com/retrohrai/Releases
+    github: retrohrai/Releases
+  - name: Console Launcher
+    category: Frontends
+    dual_screen_support: "Yes"
+    website: https://github.com/likeich/console-launcher
+    github: likeich/console-launcher
+  - name: Socket
+    category: Frontends
+    dual_screen_support: "Yes"
+    website: https://depmots.com/socket
+  - name: NeoStation
+    category: Frontends
+    dual_screen_support: "Yes"
+    website: https://github.com/misobadev/neostation-frontend
+    github: misobadev/neostation-frontend
+  - name: Jump
+    category: Frontends
+    dual_screen_support: "Yes"
+    website: https://www.patreon.com/cw/RyanRetro
+  - name: ZNeko Launcher
+    category: Frontends
+    dual_screen_support: "Yes"
+    website: https://github.com/zneko-org/zneko-launcher
+    github: zneko-org/zneko-launcher
+  - name: Argosy
+    category: Frontends
+    dual_screen_support: "Yes"
+    website: https://github.com/rommapp/argosy-launcher
+    github: rommapp/argosy-launcher
+  - name: Launchbox
+    category: Frontends
+    dual_screen_support: "Yes"
+    website: https://www.launchbox-app.com/android-download
+  - name: Cannoli
+    category: Frontends
+    dual_screen_support: "No"
+    website: https://github.com/CannoliHQ/cannoli
+    github: CannoliHQ/cannoli
+  - name: Wave Launcher
+    category: Frontends
+    dual_screen_support: "Yes"
+    website: https://github.com/WaveLauncher/WaveLauncher
+    github: WaveLauncher/WaveLauncher
+  - name: Konsoru Launcher
+    category: Frontends
+    dual_screen_support: "Yes"
+    website: https://github.com/FabianZettl/konsoru-launcher-releases
+    github: FabianZettl/konsoru-launcher-releases
+  - name: DigiBitPlay
+    category: Frontends
+    dual_screen_support: "Yes**"
+    website: https://www.patreon.com/cw/DigiBitPlay
+  - name: Nori
+    category: Frontends
+    dual_screen_support: "Yes"
+    website: https://playnori.app/#home
+  - name: Reset Collection
+    category: Frontends
+    dual_screen_support: "Yes"
+    website: https://play.google.com/store/apps/details?id=com.retroloungelab.resetcollection
+    play_store: com.retroloungelab.resetcollection
+  - name: Blip Launcher
+    category: Frontends
+    dual_screen_support: "Yes"
+    website: https://play.google.com/store/apps/details?id=com.bliplauncher
+    play_store: com.bliplauncher
+  - name: Járngreipr
+    category: Add-Ons
+    dual_screen_support: "N/A"
+    website: https://github.com/BrianJr03/Jarngreipr
+    github: BrianJr03/Jarngreipr
+  - name: Mjolnir
+    category: Add-Ons
+    dual_screen_support: "N/A"
+    website: https://github.com/blacksheepmvp/mjolnir
+    github: blacksheepmvp/mjolnir
+  - name: ES-DE Companion
+    category: Add-Ons
+    dual_screen_support: "N/A"
+    website: https://github.com/RobZombie9043/es-de-companion
+    github: RobZombie9043/es-de-companion
+
+notes:
+  - "*Does not natively display anything on the second screen, but you can specify systems or games to launch on the other screen. Works well with ES-DE Companion."
+  - "**Similar to ES-DE, it does not display anything on the second screen, but does allow specifying which screen to launch things on."

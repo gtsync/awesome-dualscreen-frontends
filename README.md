@@ -7,30 +7,30 @@ Metadata is refreshed automatically. Dual-screen support classifications are man
 | Frontend | Native Dual-Screen Support? | Version | Updated | GitHub ⭐ | Play rating | Website |
 |:-|:-:|:-|:-:|:-:|:-:|:-|
 | ES-DE Android | Yes* | — | — | — | — | [Website](https://es-de.org) |
-| Cocoon | Yes | [beta-3.12](https://github.com/KansoMirai/CocoonFE/releases/tag/beta-3.12) | 2026-11-26 | 1,604 | — | [Website](https://github.com/inssekt/CocoonFE) |
-| iiSU | Yes | [0.0.7.5](https://github.com/iisu-network/iiSU/releases/tag/0.0.7.5) | 2026-11-09 | 2,971 | — | [Website](https://github.com/iisu-network/iiSU) |
-| Beacon | No | 1.9.0.2 | 1791970017 | — | 4.4/5 | [Website](https://play.google.com/store/apps/details?id=com.radikal.gamelauncher&hl=en_US) |
-| Daijishō | No | [v1.5.0](https://github.com/TapiocaFox/Daijishou/releases/tag/v1.5.0) | 2026-01-15 | 2,004 | — | [Website](https://github.com/TapiocaFox/Daijishou) |
-| RetroHrai! | Yes | [v0.6.0](https://github.com/retrohrai/Releases/releases/tag/v0.6.0) | 2026-10-06 | 386 | — | [Website](https://github.com/retrohrai/Releases) |
-| Console Launcher | Yes | [v2.0.0-beta.8.10](https://github.com/likeich/console-launcher/releases/tag/v2.0.0-beta.8.10) | 2026-11-27 | 340 | — | [Website](https://github.com/likeich/console-launcher) |
+| Cocoon | Yes | [beta-3.12](https://github.com/KansoMirai/CocoonFE/releases/tag/beta-3.12) | 2026-11-26 | 1,624 | — | [Website](https://github.com/inssekt/CocoonFE) |
+| iiSU | Yes | [0.0.7.5](https://github.com/iisu-network/iiSU/releases/tag/0.0.7.5) | 2026-11-09 | 2,985 | — | [Website](https://github.com/iisu-network/iiSU) |
+| Beacon | No | 1.9.0.3 | 1796651524 | — | 4.4/5 | [Website](https://play.google.com/store/apps/details?id=com.radikal.gamelauncher&hl=en_US) |
+| Daijishō | No | [v1.5.0](https://github.com/TapiocaFox/Daijishou/releases/tag/v1.5.0) | 2026-01-15 | 2,009 | — | [Website](https://github.com/TapiocaFox/Daijishou) |
+| RetroHrai! | Yes | [v0.6.0](https://github.com/retrohrai/Releases/releases/tag/v0.6.0) | 2026-10-06 | 393 | — | [Website](https://github.com/retrohrai/Releases) |
+| Console Launcher | Yes | [v2.0.0-beta.8.10](https://github.com/likeich/console-launcher/releases/tag/v2.0.0-beta.8.10) | 2026-11-27 | 343 | — | [Website](https://github.com/likeich/console-launcher) |
 | Socket | Yes | — | — | — | — | [Website](https://depmots.com/socket) |
-| NeoStation | Yes | [v1.0.0-rc.2+3002](https://github.com/misobadev/neostation-frontend/releases/tag/v1.0.0-rc.2%2B3002) | 2026-11-22 | 316 | — | [Website](https://github.com/misobadev/neostation-frontend) |
+| NeoStation | Yes | [v1.0.0-rc.2+3002](https://github.com/misobadev/neostation-frontend/releases/tag/v1.0.0-rc.2%2B3002) | 2026-11-22 | 327 | — | [Website](https://github.com/misobadev/neostation-frontend) |
 | Jump | Yes | — | — | — | — | [Website ⚠️ 403](https://www.patreon.com/cw/RyanRetro) |
-| ZNeko Launcher | Yes | [v0.6.36](https://github.com/zneko-org/zneko-launcher/releases/tag/v0.6.36) | 2026-11-30 | 122 | — | [Website](https://github.com/zneko-org/zneko-launcher) |
-| Argosy | Yes | [v3.1.2](https://github.com/rommapp/argosy-launcher/releases/tag/v3.1.2) | 2026-11-30 | 758 | — | [Website](https://github.com/rommapp/argosy-launcher) |
+| ZNeko Launcher | Yes | [v0.7.0](https://github.com/zneko-org/zneko-launcher/releases/tag/v0.7.0) | 2026-12-06 | 127 | — | [Website](https://github.com/zneko-org/zneko-launcher) |
+| Argosy | Yes | [v3.3.0](https://github.com/rommapp/argosy-launcher/releases/tag/v3.3.0) | 2026-12-04 | 775 | — | [Website](https://github.com/rommapp/argosy-launcher) |
 | Launchbox | Yes | — | — | — | — | [Website](https://www.launchbox-app.com/android-download) |
 | Cannoli | No | [v1.9.1](https://github.com/CannoliHQ/cannoli/releases/tag/v1.9.1) | 2026-08-04 | 318 | — | [Website](https://github.com/CannoliHQ/cannoli) |
-| Wave Launcher | Yes | [1.0.4](https://github.com/WaveLauncher/WaveLauncher/releases/tag/1.0.4) | 2026-10-28 | 154 | — | [Website](https://github.com/WaveLauncher/WaveLauncher) |
-| Konsoru Launcher | Yes | [v0.8.0](https://github.com/FabianZettl/konsoru-launcher-releases/releases/tag/v0.8.0) | 2026-10-04 | 65 | — | [Website](https://github.com/FabianZettl/konsoru-launcher-releases) |
+| Wave Launcher | Yes | [1.0.4](https://github.com/WaveLauncher/WaveLauncher/releases/tag/1.0.4) | 2026-10-28 | 160 | — | [Website](https://github.com/WaveLauncher/WaveLauncher) |
+| Konsoru Launcher | Yes | [v0.8.0](https://github.com/FabianZettl/konsoru-launcher-releases/releases/tag/v0.8.0) | 2026-10-04 | 66 | — | [Website](https://github.com/FabianZettl/konsoru-launcher-releases) |
 | DigiBitPlay | Yes** | — | — | — | — | [Website ⚠️ 403](https://www.patreon.com/cw/DigiBitPlay) |
 | Nori | Yes | — | — | — | — | [Website](https://playnori.app/#home) |
-| Reset Collection | Yes | 2.0 | 1793816653 | — | 4.1/5 | [Website](https://play.google.com/store/apps/details?id=com.retroloungelab.resetcollection) |
+| Reset Collection | Yes | 2.1 | 1795130437 | — | 4.1/5 | [Website](https://play.google.com/store/apps/details?id=com.retroloungelab.resetcollection) |
 | Blip Launcher | Yes | — | — | — | — | [Website](https://play.google.com/store/apps/details?id=com.bliplauncher) |
 
 | **Add-Ons** | | | | | | |
-| Járngreipr | N/A | [v4.4.0](https://github.com/BrianJr03/Jarngreipr/releases/tag/v4.4.0) | 2026-11-29 | 121 | — | [Website](https://github.com/BrianJr03/Jarngreipr) |
-| Mjolnir | N/A | [v0.2.7a-hotfix](https://github.com/blacksheepmvp/mjolnir/releases/tag/v0.2.7a-hotfix) | 2026-03-05 | 183 | — | [Website](https://github.com/blacksheepmvp/mjolnir) |
-| ES-DE Companion | N/A | [v1.1.2](https://github.com/RobZombie9043/es-de-companion/releases/tag/v1.1.2) | 2026-09-23 | 140 | — | [Website](https://github.com/RobZombie9043/es-de-companion) |
+| Járngreipr | N/A | [v4.5.1](https://github.com/BrianJr03/Jarngreipr/releases/tag/v4.5.1) | 2026-12-06 | 122 | — | [Website](https://github.com/BrianJr03/Jarngreipr) |
+| Mjolnir | N/A | [v0.2.7a-hotfix](https://github.com/blacksheepmvp/mjolnir/releases/tag/v0.2.7a-hotfix) | 2026-03-05 | 186 | — | [Website](https://github.com/blacksheepmvp/mjolnir) |
+| ES-DE Companion | N/A | [v1.1.2](https://github.com/RobZombie9043/es-de-companion/releases/tag/v1.1.2) | 2026-09-23 | 141 | — | [Website](https://github.com/RobZombie9043/es-de-companion) |
 
 ## Notes
 
@@ -100,4 +100,4 @@ Screenshots are shown when they are available from a public Google Play listing.
 
 ---
 
-<sub>Generated automatically from public GitHub, Google Play, and project website metadata. A dash means the source did not provide a value. Google Play metadata is best-effort and may occasionally be unavailable. Last generated: 2026-11-30 23:26 UTC.</sub>
+<sub>Generated automatically from public GitHub, Google Play, and project website metadata. A dash means the source did not provide a value. Google Play metadata is best-effort and may occasionally be unavailable. Last generated: 2026-12-07 23:51 UTC.</sub>

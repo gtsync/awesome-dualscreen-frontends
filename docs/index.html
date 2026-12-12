@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dual-screen Android frontends</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A plain list of Android game launchers and frontends that work on dual-screen handhelds like the AYN Thor, with download links and latest versions.">
+<style>
+  :root {
+    --bg: #fbfbf9; --fg: #1d2326; --muted: #667075; --line: #dde1e0;
+    --accent: #0b6e6e; --row: #f2f5f4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #14181a; --fg: #e4e8e7; --muted: #8d989c; --line: #2a3235; --accent: #5cc4c0; --row: #1a2023; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 56rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  h1 { font-size: 1.6rem; margin: 0 0 .25rem; letter-spacing: -.01em; }
+  h2 { font-size: 1.05rem; margin: 2.25rem 0 .5rem; }
+  .sub { color: var(--muted); margin: 0 0 1.5rem; }
+  input[type=search] { width: 100%; max-width: 20rem; padding: .5rem .7rem; font: inherit;
+         color: inherit; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; }
+  .scroll { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; min-width: 34rem; }
+  th, td { text-align: left; padding: .5rem .6rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-weight: 600; color: var(--muted); font-size: .9rem; }
+  tbody tr:hover { background: var(--row); }
+  td.name { font-weight: 600; }
+  td.ver, td.date { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  td.date { color: var(--muted); }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  a:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .warn { color: var(--muted); }
+  .notes { margin-top: 2rem; color: var(--muted); font-size: .9rem; }
+  .notes p { margin: .25rem 0; }
+  footer { margin-top: 2rem; color: var(--muted); font-size: .85rem; }
+  @media (max-width: 36rem) { .hide-sm { display: none; } table { min-width: 0; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Dual-screen Android frontends</h1>
+  <p class="sub">Launchers and frontends for devices like the AYN Thor, and where to get them.</p>
+  <input type="search" id="q" placeholder="Filter" aria-label="Filter the list">
+  <div id="out" aria-live="polite"></div>
+  <div class="notes" id="notes"></div>
+  <footer id="foot"></footer>
+</main>
+<script>
+const out = document.getElementById("out");
+let DATA = null;
+
+const day = s => (s ? s.slice(0, 10) : "");
+const pretty = u => u.replace(/^https?:\/\/(www\.)?/, "").replace(/#.*$/, "").replace(/\/$/, "")
+  .replace(/^play\.google\.com\/store\/apps\/details\?id=([^&]+).*/, "Google Play: $1");
+
+function render(filter = "") {
+  out.replaceChildren();
+  const f = filter.trim().toLowerCase();
+  for (const s of DATA.sections) {
+    const rows = s.entries.filter(e => !f || e.name.toLowerCase().includes(f));
+    if (!rows.length) continue;
+    const h = document.createElement("h2"); h.textContent = s.title; out.append(h);
+    const wrap = document.createElement("div"); wrap.className = "scroll";
+    const t = document.createElement("table");
+    t.innerHTML = "<thead><tr><th>Name</th><th>Dual-screen</th><th>Latest</th><th class='hide-sm'>Updated</th><th>Link</th></tr></thead>";
+    const tb = document.createElement("tbody");
+    for (const e of rows) {
+      const tr = document.createElement("tr");
+      const cell = (cls, node) => { const td = document.createElement("td"); if (cls) td.className = cls;
+        if (typeof node === "string") td.textContent = node; else if (node) td.append(node); tr.append(td); return td; };
+      cell("name", e.name);
+      cell("", e.dual + (e.footnote ? "*".repeat(e.footnote) : ""));
+      const v = cell("ver", e.version || "");
+      if (e.error) { v.classList.add("warn"); v.title = "Last check failed; showing previous value"; }
+      cell("date hide-sm", day(e.updated));
+      const a = document.createElement("a"); a.href = e.url; a.textContent = pretty(e.url); a.rel = "noopener";
+      cell("", a);
+      tb.append(tr);
+    }
+    t.append(tb); wrap.append(t); out.append(wrap);
+  }
+  if (!out.children.length) out.textContent = "No matches.";
+}
+
+fetch("data.json").then(r => r.json()).then(d => {
+  DATA = d;
+  render();
+  const notes = document.getElementById("notes");
+  for (const [n, text] of Object.entries(d.footnotes || {})) {
+    const p = document.createElement("p"); p.textContent = "*".repeat(+n) + " " + text; notes.append(p);
+  }
+  if (d.checked) document.getElementById("foot").textContent = "Versions checked " + day(d.checked) + ".";
+}).catch(() => { out.textContent = "Could not load data.json."; });
+
+document.getElementById("q").addEventListener("input", e => DATA && render(e.target.value));
+</script>
+</body>
+</html>

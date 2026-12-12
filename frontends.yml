@@ -1,0 +1,53 @@
+# Source of truth. Edit this file, push, and the site rebuilds.
+#
+# Version source is auto-detected from `url`:
+#   github.com/<owner>/<repo>            -> latest GitHub release (falls back to latest tag)
+#   play.google.com/...?id=<package>     -> Google Play listing
+#   anything else                        -> no auto-check, unless you add a regex (below)
+#
+# Optional per-entry keys:
+#   footnote: 1                 marks the Dual-screen cell with the matching footnote
+#   version_url: https://...    page to fetch when `url` isn't the page that shows the version
+#   version_regex: 'v?(\d+\.\d+\.\d+)'   first capture group is the version; runs on the page's visible text (tags stripped)
+#   date_regex: '(\d{4}-\d{2}-\d{2})'     optional, first capture group is the release date
+#   raw: true                   run the regexes on the raw HTML instead of visible text
+#   source: none                skip version checks for this entry
+
+footnotes:
+  1: "Does not display anything on the second screen, but you can choose which systems or games launch on the other screen. Works well with ES-DE Companion."
+  2: "Same as ES-DE: nothing is shown on the second screen, but you can choose which screen launches things."
+
+sections:
+  - title: Frontends
+    entries:
+      - {name: ES-DE Android, dual: "Yes", footnote: 1, url: "http://es-de.org", version_regex: 'latest version is\s+v?(\d+(?:\.\d+)+)', date_regex: 'released\s+(\d{4}-\d{2}-\d{2})'}
+      - {name: Cocoon, dual: "Yes", url: "https://github.com/inssekt/CocoonFE"}
+      - {name: iiSU, dual: "Yes", url: "https://github.com/iisu-network/iiSU"}
+      - {name: Beacon, dual: "No", url: "https://play.google.com/store/apps/details?id=com.radikal.gamelauncher&hl=en_US"}
+      - {name: Daijishō, dual: "No", url: "https://github.com/TapiocaFox/Daijishou"}
+      - {name: RetroHrai!, dual: "Yes", url: "https://github.com/retrohrai/Releases"}
+      - {name: Console Launcher, dual: "Yes", url: "https://github.com/likeich/console-launcher"}
+      - {name: Socket, dual: "Yes", url: "https://depmots.com/socket", version_regex: 'Socket\s+v?(\d+(?:\.\d+)+)\s+Released!'}
+      - {name: NeoStation, dual: "Yes", url: "https://github.com/misobadev/neostation-frontend"}
+      - {name: Jump, dual: "Yes", url: "https://www.patreon.com/cw/RyanRetro"}
+      - {name: ZNeko Launcher, dual: "Yes", url: "https://github.com/zneko-org/zneko-launcher"}
+      - {name: Argosy, dual: "Yes", url: "https://github.com/rommapp/argosy-launcher"}
+      - {name: Launchbox, dual: "Yes", url: "https://www.launchbox-app.com/android-download", version_url: "https://www.launchbox-app.com/android", version_regex: 'Version\s+(\d+(?:\.\d+)+)'}
+      - {name: Cannoli, dual: "No", url: "https://github.com/CannoliHQ/cannoli"}
+      - {name: Wave Launcher, dual: "Yes", url: "https://github.com/WaveLauncher/WaveLauncher"}
+      - {name: Konsoru Launcher, dual: "Yes", url: "https://github.com/FabianZettl/konsoru-launcher-releases"}
+      - {name: DigiBitPlay, dual: "Yes", footnote: 2, url: "https://www.patreon.com/cw/DigiBitPlay"}
+      - {name: Nori, dual: "Yes", url: "https://playnori.app/#home", version_regex: 'Release history\s+Latest\s+v?(\d+(?:\.\d+)+)'}
+      - {name: Reset Collection, dual: "Yes", url: "https://play.google.com/store/apps/details?id=com.retroloungelab.resetcollection"}
+      - {name: Blip Launcher, dual: "Yes", url: "https://play.google.com/store/apps/details?id=com.bliplauncher"}
+      - {name: MirMire Launcher, dual: "Yes", url: "https://github.com/Mirmire-Launcher/mirmire"}
+
+  - title: Non-gaming
+    entries:
+      - {name: Microsoft Launcher, dual: "Yes", url: "https://play.google.com/store/apps/details?id=com.microsoft.launcher&hl=en_US"}
+
+  - title: Add-ons
+    entries:
+      - {name: Járngreipr, dual: "N/A", url: "https://github.com/BrianJr03/Jarngreipr"}
+      - {name: Mjolnir, dual: "N/A", url: "https://github.com/blacksheepmvp/mjolnir"}
+      - {name: ES-DE Companion, dual: "N/A", url: "https://github.com/RobZombie9043/es-de-companion"}

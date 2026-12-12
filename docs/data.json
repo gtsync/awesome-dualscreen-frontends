@@ -1,1 +1,203 @@
-{"footnotes":{},"sections":[],"checked":null}
+{
+  "footnotes": {
+    "1": "Does not display anything on the second screen, but you can choose which systems or games launch on the other screen. Works well with ES-DE Companion.",
+    "2": "Same as ES-DE: nothing is shown on the second screen, but you can choose which screen launches things."
+  },
+  "sections": [
+    {
+      "title": "Frontends",
+      "entries": [
+        {
+          "name": "ES-DE Android",
+          "dual": "Yes",
+          "url": "http://es-de.org",
+          "footnote": 1,
+          "version": null,
+          "updated": null,
+          "error": "HTTPConnectionPool(host='es-de.org', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConnection(host='es-de.org', port=80): Failed to establish a new connection: [Errno 1"
+        },
+        {
+          "name": "Cocoon",
+          "dual": "Yes",
+          "url": "https://github.com/inssekt/CocoonFE",
+          "version": "beta-3.13",
+          "updated": "2026-12-09T22:36:14Z"
+        },
+        {
+          "name": "iiSU",
+          "dual": "Yes",
+          "url": "https://github.com/iisu-network/iiSU",
+          "version": "0.0.7.5",
+          "updated": "2026-11-09T02:50:05Z"
+        },
+        {
+          "name": "Beacon",
+          "dual": "No",
+          "url": "https://play.google.com/store/apps/details?id=com.radikal.gamelauncher&hl=en_US",
+          "version": "1.9.0.3",
+          "updated": "2026-12-07T13:52:04+00:00"
+        },
+        {
+          "name": "Daijishō",
+          "dual": "No",
+          "url": "https://github.com/TapiocaFox/Daijishou",
+          "version": "v1.5.0",
+          "updated": "2026-01-15T22:26:35Z"
+        },
+        {
+          "name": "RetroHrai!",
+          "dual": "Yes",
+          "url": "https://github.com/retrohrai/Releases",
+          "version": "v0.6.0",
+          "updated": "2026-10-06T15:18:09Z"
+        },
+        {
+          "name": "Console Launcher",
+          "dual": "Yes",
+          "url": "https://github.com/likeich/console-launcher",
+          "version": "v2.0.0-beta.8.9",
+          "updated": "2026-11-24T18:07:40Z"
+        },
+        {
+          "name": "Socket",
+          "dual": "Yes",
+          "url": "https://depmots.com/socket",
+          "version": "0.11.0",
+          "updated": null
+        },
+        {
+          "name": "NeoStation",
+          "dual": "Yes",
+          "url": "https://github.com/misobadev/neostation-frontend",
+          "version": "v1.0.0-rc.2+3002",
+          "updated": "2026-11-22T01:53:31Z"
+        },
+        {
+          "name": "Jump",
+          "dual": "Yes",
+          "url": "https://www.patreon.com/cw/RyanRetro",
+          "version": null,
+          "updated": null
+        },
+        {
+          "name": "ZNeko Launcher",
+          "dual": "Yes",
+          "url": "https://github.com/zneko-org/zneko-launcher",
+          "version": "v0.7.1",
+          "updated": "2026-12-10T09:00:15Z"
+        },
+        {
+          "name": "Argosy",
+          "dual": "Yes",
+          "url": "https://github.com/rommapp/argosy-launcher",
+          "version": "v3.6.0-beta.1",
+          "updated": "2026-12-11T08:13:23Z"
+        },
+        {
+          "name": "Launchbox",
+          "dual": "Yes",
+          "url": "https://www.launchbox-app.com/android-download",
+          "version": null,
+          "updated": null,
+          "error": "version_regex did not match on https://www.launchbox-app.com/android"
+        },
+        {
+          "name": "Cannoli",
+          "dual": "No",
+          "url": "https://github.com/CannoliHQ/cannoli",
+          "version": "v1.9.1",
+          "updated": "2026-08-04T02:07:27Z"
+        },
+        {
+          "name": "Wave Launcher",
+          "dual": "Yes",
+          "url": "https://github.com/WaveLauncher/WaveLauncher",
+          "version": "1.1.0",
+          "updated": "2026-12-09T13:58:28Z"
+        },
+        {
+          "name": "Konsoru Launcher",
+          "dual": "Yes",
+          "url": "https://github.com/FabianZettl/konsoru-launcher-releases",
+          "version": "v0.8.0",
+          "updated": "2026-10-04T16:57:54Z"
+        },
+        {
+          "name": "DigiBitPlay",
+          "dual": "Yes",
+          "url": "https://www.patreon.com/cw/DigiBitPlay",
+          "footnote": 2,
+          "version": null,
+          "updated": null
+        },
+        {
+          "name": "Nori",
+          "dual": "Yes",
+          "url": "https://playnori.app/#home",
+          "version": "0.8.2.1",
+          "updated": null
+        },
+        {
+          "name": "Reset Collection",
+          "dual": "Yes",
+          "url": "https://play.google.com/store/apps/details?id=com.retroloungelab.resetcollection",
+          "version": "2.1",
+          "updated": "2026-11-19T23:20:37+00:00"
+        },
+        {
+          "name": "Blip Launcher",
+          "dual": "Yes",
+          "url": "https://play.google.com/store/apps/details?id=com.bliplauncher",
+          "version": null,
+          "updated": null
+        },
+        {
+          "name": "MirMire Launcher",
+          "dual": "Yes",
+          "url": "https://github.com/Mirmire-Launcher/mirmire",
+          "version": "v1.6.7",
+          "updated": "2026-12-10T17:24:11Z"
+        }
+      ]
+    },
+    {
+      "title": "Non-gaming",
+      "entries": [
+        {
+          "name": "Microsoft Launcher",
+          "dual": "Yes",
+          "url": "https://play.google.com/store/apps/details?id=com.microsoft.launcher&hl=en_US",
+          "version": "6.260701.0.1180290",
+          "updated": "2026-12-07T02:48:05+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Add-ons",
+      "entries": [
+        {
+          "name": "Járngreipr",
+          "dual": "N/A",
+          "url": "https://github.com/BrianJr03/Jarngreipr",
+          "version": "v4.5.1",
+          "updated": "2026-12-06T19:32:56Z"
+        },
+        {
+          "name": "Mjolnir",
+          "dual": "N/A",
+          "url": "https://github.com/blacksheepmvp/mjolnir",
+          "version": "v0.2.7a-hotfix",
+          "updated": "2026-03-05T05:28:44Z"
+        },
+        {
+          "name": "ES-DE Companion",
+          "dual": "N/A",
+          "url": "https://github.com/RobZombie9043/es-de-companion",
+          "version": "v1.1.2",
+          "updated": "2026-09-23T06:31:00Z"
+        }
+      ]
+    }
+  ],
+  "checked": "2026-12-12T01:34:35+00:00"
+}

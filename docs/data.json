@@ -12,9 +12,8 @@
           "dual": "Yes",
           "url": "http://es-de.org",
           "footnote": 1,
-          "version": null,
-          "updated": null,
-          "error": "HTTPConnectionPool(host='es-de.org', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConnection(host='es-de.org', port=80): Failed to establish a new connection: [Errno 1"
+          "version": "3.5.0",
+          "updated": "2026-09-30"
         },
         {
           "name": "Cocoon",
@@ -83,15 +82,15 @@
           "name": "ZNeko Launcher",
           "dual": "Yes",
           "url": "https://github.com/zneko-org/zneko-launcher",
-          "version": "v0.7.1",
-          "updated": "2026-12-10T09:00:15Z"
+          "version": "v0.7.2",
+          "updated": "2026-12-12T12:28:35Z"
         },
         {
           "name": "Argosy",
           "dual": "Yes",
           "url": "https://github.com/rommapp/argosy-launcher",
-          "version": "v3.6.0-beta.1",
-          "updated": "2026-12-11T08:13:23Z"
+          "version": "v3.6.0-beta.3",
+          "updated": "2026-12-12T10:47:30Z"
         },
         {
           "name": "Launchbox",
@@ -199,5 +198,5 @@
       ]
     }
   ],
-  "checked": "2026-12-12T01:37:58+00:00"
+  "checked": "2026-12-12T22:27:16+00:00"
 }

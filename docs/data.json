@@ -89,8 +89,8 @@
           "name": "Argosy",
           "dual": "Yes",
           "url": "https://github.com/rommapp/argosy-launcher",
-          "version": "v3.6.0-beta.3",
-          "updated": "2026-12-12T10:47:30Z"
+          "version": "v3.6.0-beta.6",
+          "updated": "2026-12-13T20:44:40Z"
         },
         {
           "name": "Launchbox",
@@ -198,5 +198,5 @@
       ]
     }
   ],
-  "checked": "2026-12-12T22:27:16+00:00"
+  "checked": "2026-12-13T21:55:02+00:00"
 }

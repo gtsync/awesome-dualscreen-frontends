@@ -13,7 +13,8 @@
           "url": "http://es-de.org",
           "footnote": 1,
           "version": "3.5.0",
-          "updated": "2026-09-30"
+          "updated": "2026-09-30",
+          "error": "HTTPConnectionPool(host='es-de.org', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConnection(host='es-de.org', port=80): Failed to establish a new connection: [Errno 1"
         },
         {
           "name": "Cocoon",
@@ -89,8 +90,8 @@
           "name": "Argosy",
           "dual": "Yes",
           "url": "https://github.com/rommapp/argosy-launcher",
-          "version": "v3.6.0-beta.6",
-          "updated": "2026-12-13T20:44:40Z"
+          "version": "v3.6.0-beta.8",
+          "updated": "2026-12-15T00:15:47Z"
         },
         {
           "name": "Launchbox",
@@ -140,8 +141,8 @@
           "name": "Reset Collection",
           "dual": "Yes",
           "url": "https://play.google.com/store/apps/details?id=com.retroloungelab.resetcollection",
-          "version": "2.1",
-          "updated": "2026-11-19T23:20:37+00:00"
+          "version": "2.2",
+          "updated": "2026-12-12T01:50:04+00:00"
         },
         {
           "name": "Blip Launcher",
@@ -154,8 +155,8 @@
           "name": "MirMire Launcher",
           "dual": "Yes",
           "url": "https://github.com/Mirmire-Launcher/mirmire",
-          "version": "v1.6.7",
-          "updated": "2026-12-10T17:24:11Z"
+          "version": "v1.6.8",
+          "updated": "2026-12-14T06:02:28Z"
         }
       ]
     },
@@ -198,5 +199,5 @@
       ]
     }
   ],
-  "checked": "2026-12-13T21:55:02+00:00"
+  "checked": "2026-12-15T02:07:17+00:00"
 }

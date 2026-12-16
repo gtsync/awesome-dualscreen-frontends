@@ -13,8 +13,7 @@
           "url": "http://es-de.org",
           "footnote": 1,
           "version": "3.5.0",
-          "updated": "2026-09-30",
-          "error": "HTTPConnectionPool(host='es-de.org', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConnection(host='es-de.org', port=80): Failed to establish a new connection: [Errno 1"
+          "updated": "2026-09-30"
         },
         {
           "name": "Cocoon",
@@ -90,8 +89,8 @@
           "name": "Argosy",
           "dual": "Yes",
           "url": "https://github.com/rommapp/argosy-launcher",
-          "version": "v3.6.0-beta.8",
-          "updated": "2026-12-15T00:15:47Z"
+          "version": "v3.6.1",
+          "updated": "2026-12-15T21:46:05Z"
         },
         {
           "name": "Launchbox",
@@ -155,8 +154,8 @@
           "name": "MirMire Launcher",
           "dual": "Yes",
           "url": "https://github.com/Mirmire-Launcher/mirmire",
-          "version": "v1.6.8",
-          "updated": "2026-12-14T06:02:28Z"
+          "version": "v1.6.10",
+          "updated": "2026-12-15T22:14:27Z"
         }
       ]
     },
@@ -199,5 +198,5 @@
       ]
     }
   ],
-  "checked": "2026-12-15T02:07:17+00:00"
+  "checked": "2026-12-16T02:28:47+00:00"
 }

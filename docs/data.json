@@ -82,15 +82,15 @@
           "name": "ZNeko Launcher",
           "dual": "Yes",
           "url": "https://github.com/zneko-org/zneko-launcher",
-          "version": "v0.7.2",
-          "updated": "2026-12-12T12:28:35Z"
+          "version": "v0.7.3",
+          "updated": "2026-12-16T15:22:09Z"
         },
         {
           "name": "Argosy",
           "dual": "Yes",
           "url": "https://github.com/rommapp/argosy-launcher",
-          "version": "v3.6.1",
-          "updated": "2026-12-15T21:46:05Z"
+          "version": "v3.7.0",
+          "updated": "2026-12-16T13:06:41Z"
         },
         {
           "name": "Launchbox",
@@ -154,8 +154,8 @@
           "name": "MirMire Launcher",
           "dual": "Yes",
           "url": "https://github.com/Mirmire-Launcher/mirmire",
-          "version": "v1.6.10",
-          "updated": "2026-12-15T22:14:27Z"
+          "version": "v1.6.12",
+          "updated": "2026-12-16T07:23:23Z"
         }
       ]
     },
@@ -198,5 +198,5 @@
       ]
     }
   ],
-  "checked": "2026-12-16T02:28:47+00:00"
+  "checked": "2026-12-16T17:23:35+00:00"
 }

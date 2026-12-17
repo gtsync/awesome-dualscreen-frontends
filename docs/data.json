@@ -89,8 +89,8 @@
           "name": "Argosy",
           "dual": "Yes",
           "url": "https://github.com/rommapp/argosy-launcher",
-          "version": "v3.7.0",
-          "updated": "2026-12-16T13:06:41Z"
+          "version": "v3.8.0",
+          "updated": "2026-12-17T12:31:47Z"
         },
         {
           "name": "Launchbox",
@@ -154,8 +154,8 @@
           "name": "MirMire Launcher",
           "dual": "Yes",
           "url": "https://github.com/Mirmire-Launcher/mirmire",
-          "version": "v1.6.12",
-          "updated": "2026-12-16T07:23:23Z"
+          "version": "v1.6.16",
+          "updated": "2026-12-17T07:39:42Z"
         }
       ]
     },
@@ -198,5 +198,5 @@
       ]
     }
   ],
-  "checked": "2026-12-16T17:23:35+00:00"
+  "checked": "2026-12-17T13:24:30+00:00"
 }

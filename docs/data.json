@@ -82,15 +82,15 @@
           "name": "ZNeko Launcher",
           "dual": "Yes",
           "url": "https://github.com/zneko-org/zneko-launcher",
-          "version": "v0.7.4",
-          "updated": "2026-12-18T16:04:16Z"
+          "version": "v0.7.6",
+          "updated": "2026-12-21T12:13:59Z"
         },
         {
           "name": "Argosy",
           "dual": "Yes",
           "url": "https://github.com/rommapp/argosy-launcher",
-          "version": "v3.9.0",
-          "updated": "2026-12-19T02:53:15Z"
+          "version": "v3.10.0",
+          "updated": "2026-12-21T11:18:32Z"
         },
         {
           "name": "Launchbox",
@@ -133,7 +133,7 @@
           "name": "Nori",
           "dual": "Yes",
           "url": "https://playnori.app/#home",
-          "version": "0.8.5",
+          "version": "0.8.6",
           "updated": null
         },
         {
@@ -154,8 +154,8 @@
           "name": "MirMire Launcher",
           "dual": "Yes",
           "url": "https://github.com/Mirmire-Launcher/mirmire",
-          "version": "v1.6.19",
-          "updated": "2026-12-20T07:53:01Z"
+          "version": "v1.6.22",
+          "updated": "2026-12-21T07:12:39Z"
         }
       ]
     },
@@ -166,7 +166,7 @@
           "name": "Microsoft Launcher",
           "dual": "Yes",
           "url": "https://play.google.com/store/apps/details?id=com.microsoft.launcher&hl=en_US",
-          "version": "6.260701.0.1180290",
+          "version": "6.261102.0.1181450",
           "updated": "2026-12-07T02:48:05+00:00"
         }
       ]
@@ -198,5 +198,5 @@
       ]
     }
   ],
-  "checked": "2026-12-20T12:34:49+00:00"
+  "checked": "2026-12-21T15:43:47+00:00"
 }

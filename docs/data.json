@@ -154,8 +154,8 @@
           "name": "MirMire Launcher",
           "dual": "Yes",
           "url": "https://github.com/Mirmire-Launcher/mirmire",
-          "version": "v1.6.27",
-          "updated": "2026-12-26T05:34:29Z"
+          "version": "v1.6.28",
+          "updated": "2026-12-28T05:57:35Z"
         }
       ]
     },
@@ -198,5 +198,5 @@
       ]
     }
   ],
-  "checked": "2026-12-27T13:35:36+00:00"
+  "checked": "2026-12-28T16:55:22+00:00"
 }

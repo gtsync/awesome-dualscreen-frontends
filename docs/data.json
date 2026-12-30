@@ -13,8 +13,7 @@
           "url": "http://es-de.org",
           "footnote": 1,
           "version": "3.5.0",
-          "updated": "2026-09-30",
-          "error": "HTTPConnectionPool(host='es-de.org', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConnection(host='es-de.org', port=80): Failed to establish a new connection: [Errno 1"
+          "updated": "2026-09-30"
         },
         {
           "name": "Cocoon",
@@ -83,15 +82,15 @@
           "name": "ZNeko Launcher",
           "dual": "Yes",
           "url": "https://github.com/zneko-org/zneko-launcher",
-          "version": "v0.7.9",
-          "updated": "2026-12-27T01:53:48Z"
+          "version": "v0.7.10",
+          "updated": "2026-12-30T14:02:39Z"
         },
         {
           "name": "Argosy",
           "dual": "Yes",
           "url": "https://github.com/rommapp/argosy-launcher",
-          "version": "v3.15.0",
-          "updated": "2026-12-29T10:47:55Z"
+          "version": "v3.16.0",
+          "updated": "2026-12-30T04:10:18Z"
         },
         {
           "name": "Launchbox",
@@ -134,7 +133,7 @@
           "name": "Nori",
           "dual": "Yes",
           "url": "https://playnori.app/#home",
-          "version": "0.9.0",
+          "version": "0.9.0.1",
           "updated": null
         },
         {
@@ -155,8 +154,8 @@
           "name": "MirMire Launcher",
           "dual": "Yes",
           "url": "https://github.com/Mirmire-Launcher/mirmire",
-          "version": "v1.6.28",
-          "updated": "2026-12-28T05:57:35Z"
+          "version": "v1.6.29",
+          "updated": "2026-12-29T17:25:13Z"
         }
       ]
     },
@@ -199,5 +198,5 @@
       ]
     }
   ],
-  "checked": "2026-12-29T15:12:45+00:00"
+  "checked": "2026-12-30T14:30:50+00:00"
 }
